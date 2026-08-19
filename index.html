@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HKU Online Learning Buddy Scheme</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=20260820e">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="svg-sprite" aria-hidden="true">
+    <symbol id="i-calendar" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18"/></symbol>
+    <symbol id="i-video" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="M16 10l6-3v10l-6-3z"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 9l10-5 10 5-10 5L2 9z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-4 7 4v13M9 21v-6h6v6"/></symbol>
+    <symbol id="i-teach" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="8" r="3"/><path d="M5 20v-1a5 5 0 0 1 5-5h4a5 5 0 0 1 5 5v1"/><path d="M19 8h2M3 8h2M12 3V1"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 18v-8a5 5 0 0 1 5-5h6a5 5 0 0 1 5 5v4a5 5 0 0 1-5 5H9l-5 3z"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v4M12 17v4M4.9 6.5l2.8 2.8M16.3 14.7l2.8 2.8M3 12h4M17 12h4M4.9 17.5l2.8-2.8M16.3 9.3l2.8-2.8"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2 4 4 0 0 1 7 2c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-cert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="9" r="6"/><path d="M8.5 13.5L7 21l5-2 5 2-1.5-7.5"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></symbol>
+  </svg>
+
+  <header class="site-header" id="top">
+    <nav class="nav">
+      <a href="#top" class="nav__brand">
+        <img src="images/hku-logo.png" alt="The University of Hong Kong" class="nav__logo">
+      </a>
+      <button class="nav__toggle" id="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+        <span class="nav__toggle-bar"></span>
+      </button>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#why" class="nav__link">Why It Matters</a></li>
+        <li><a href="#impact" class="nav__link">Impact</a></li>
+        <li><a href="#voices" class="nav__link">Voices</a></li>
+        <li><a href="#contact" class="nav__link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">The University of Hong Kong</p>
+          <h1 class="hero__title">HKU Online Learning Buddy Scheme</h1>
+          <p class="hero__subtitle">Connecting Future Chinese Language Educators with International School Communities</p>
+          <img class="hero__motif" src="images/graphics/motif-connection.png" alt="">
+        </div>
+        <figure class="hero__art">
+          <img src="images/graphics/illustration-tutoring.png" alt="">
+        </figure>
+      </div>
+
+      <div class="container">
+        <ul class="stats">
+          <li>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-calendar"></use></svg></span>
+            <strong>2019</strong>
+            <span>Established</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-video"></use></svg></span>
+            <strong>One-to-one</strong>
+            <span>Online tutoring</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-grad"></use></svg></span>
+            <strong>MEd–TCLL &amp; MEd–TCSL</strong>
+            <span>Master&rsquo;s programmes</span>
+          </li>
+          <li>
+            <span class="icon" aria-hidden="true"><svg><use href="#i-school"></use></svg></span>
+            <strong>4 schools</strong>
+            <span>Partner international schools</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="gallery">
+      <div class="container gallery__row">
+        <figure>
+          <img src="images/sessions/oral-practice.png" alt="One-to-one online tutoring session">
+          <figcaption>(AI generated image)</figcaption>
+        </figure>
+        <figure>
+          <img src="images/sessions/literature-discussion.png" alt="One-to-one online tutoring session">
+          <figcaption>(AI generated image)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="container about__grid">
+        <figure class="about__art">
+          <img src="images/graphics/illustration-partnership.png" alt="">
+        </figure>
+        <div>
+          <h2 class="section-title">About the Scheme</h2>
+          <div class="chip-row">
+            <article class="chip">
+              <span class="icon" aria-hidden="true"><svg><use href="#i-book"></use></svg></span>
+              <p>MEd–TCLL<br><small>Teaching Chinese Language and Literature in International Education</small></p>
+            </article>
+            <article class="chip">
+              <span class="icon" aria-hidden="true"><svg><use href="#i-globe"></use></svg></span>
+              <p>MEd–TCSL<br><small>Teaching Chinese as a Second Language</small></p>
+            </article>
+          </div>
+          <p class="label">Partner schools</p>
+          <ul class="schools">
+            <li>Li Po Chun United World College of Hong Kong</li>
+            <li>Korean International School</li>
+            <li>Yew Chung International School</li>
+            <li>ELCHK Lutheran Academy</li>
+          </ul>
+          <details class="more">
+            <summary>Read more</summary>
+            <p>Established in 2019, the HKU Online Learning Buddy Scheme is a service-learning initiative that connects HKU Master&rsquo;s students with secondary students from partner international schools through personalised one-to-one online Chinese language tutoring.</p>
+            <p>The Scheme provides authentic teaching opportunities for our Master&rsquo;s students while offering meaningful learning support to secondary school students. By bridging educational theory with real-world teaching practice, the Scheme fosters mutually beneficial partnerships between HKU and international schools.</p>
+            <p>The Scheme primarily involves students enrolled in the following Master&rsquo;s programmes: Master of Education in Teaching Chinese Language and Literature in International Education (MEd–TCLL) and Master of Education in Teaching Chinese as a Second Language (MEd–TCSL).</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="why" id="why">
+      <div class="container">
+        <h2 class="section-title">Why It Matters</h2>
+        <div class="benefit-boards">
+          <article class="board">
+            <h3>Benefits for HKU Master&rsquo;s Students</h3>
+            <ul>
+              <li><span class="icon"><svg><use href="#i-teach"></use></svg></span>Gain authentic one-to-one teaching experience</li>
+              <li><span class="icon"><svg><use href="#i-spark"></use></svg></span>Develop practical teaching skills in real educational contexts</li>
+              <li><span class="icon"><svg><use href="#i-globe"></use></svg></span>Gain exposure to diverse international curricula and school settings</li>
+              <li><span class="icon"><svg><use href="#i-chat"></use></svg></span>Strengthen professional confidence and intercultural communication skills</li>
+              <li><span class="icon"><svg><use href="#i-heart"></use></svg></span>Participate in meaningful service-learning experiences</li>
+              <li><span class="icon"><svg><use href="#i-grad"></use></svg></span>Broaden future career opportunities</li>
+              <li><span class="icon"><svg><use href="#i-cert"></use></svg></span>Receive a Certificate of Appreciation from participating schools</li>
+            </ul>
+          </article>
+          <article class="board">
+            <h3>Benefits for Partner School Students</h3>
+            <ul>
+              <li><span class="icon"><svg><use href="#i-video"></use></svg></span>Receive complimentary one-to-one Chinese language tutoring</li>
+              <li><span class="icon"><svg><use href="#i-teach"></use></svg></span>Enjoy personalised learning support tailored to individual needs</li>
+              <li><span class="icon"><svg><use href="#i-chat"></use></svg></span>Experience meaningful opportunities to use Chinese in authentic learning contexts</li>
+              <li><span class="icon"><svg><use href="#i-book"></use></svg></span>Receive additional support to strengthen Chinese language proficiency in</li>
+              <li><span class="icon"><svg><use href="#i-spark"></use></svg></span>Build confidence and motivation in Chinese language learning</li>
+            </ul>
+          </article>
+        </div>
+        <details class="more more--light">
+          <summary>Read more</summary>
+          <p>Both the MEd (TCLL) and MEd (TCSL) programmes prepare future Chinese language educators through a rigorous curriculum and supervised teaching practicum in authentic educational settings. While practicum placements provide valuable classroom experience, they are naturally limited to a single school setting and curriculum.</p>
+          <p>The HKU Online Learning Buddy Scheme further extends this experience by exposing Master&rsquo;s students to a wider range of international curricula and learning environments through personalised one-to-one online tutoring. This enables students to broaden their professional perspectives, strengthen their teaching competence, and develop greater confidence as future educators. At the same time, the Scheme provides secondary students from our partner schools with additional Chinese language support tailored to their individual learning needs.</p>
+          <p>The Scheme creates meaningful benefits for both HKU students and partner schools, demonstrating HKU&rsquo;s commitment to service learning, educational excellence, and community engagement.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="impact" id="impact">
+      <div class="container impact__wrap">
+        <div class="impact__stat">
+          <p class="impact__number">96%–98%</p>
+          <p class="impact__label">voluntary participation each year</p>
+        </div>
+        <div>
+          <h2 class="section-title">Scheme Impact</h2>
+          <p class="impact__text">Consistently positive feedback from Master&rsquo;s students, partner schools, teachers, and secondary learners since 2019.</p>
+          <details class="more">
+            <summary>Read more</summary>
+            <p>Since its establishment in 2019, the HKU Online Learning Buddy Scheme has received consistently positive feedback from Master&rsquo;s students, partner schools, teachers, and secondary learners.</p>
+            <p>The Scheme continues to achieve an exceptionally high voluntary participation rate, ranging from 96% to 98% each year, reflecting our students&rsquo; strong commitment to professional development and educational service. Testimonials from both participants and partner schools highlight the Scheme&rsquo;s lasting educational value and positive community impact.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="voices" id="voices">
+      <div class="container">
+        <h2 class="section-title">Voices from Partner School Teachers</h2>
+        <div class="quotes">
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>On behalf of the Chinese team, we sincerely appreciate the wonderful opportunity you&rsquo;ve created by launching this program, which encourages teaching and learning to extend beyond the classroom. We also want to thank all the online buddies for dedicating their time to help our students learn.</p>
+            <footer>From Partnership School, 2024</footer>
+          </article>
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>All the HKU Online Buddy students completed their service on April 23. They were incredibly helpful, and our students benefited greatly from their support in preparing for the speaking exams. We are very grateful for the partnership and the valuable guidance your students received.</p>
+            <footer>From Partnership School, 2026</footer>
+          </article>
+        </div>
+
+        <h2 class="section-title voices__next">Voices from Participating Students</h2>
+        <div class="quotes">
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>It has been a truly rewarding experience to participate in the Online Buddy scheme this year. The opportunity to support students in their Chinese learning journey, even in a virtual setting, has not only allowed me to grow as a future educator but also deepened my understanding of how to build meaningful connections with learners across different contexts.</p>
+            <footer>Dong, 2026</footer>
+          </article>
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>Being part of the Online Buddy volunteering scheme has been a meaningful and rewarding experience for me, and I am grateful for the opportunity to share, learn, and grow together with students. I will continue to carry forward the spirit and contribute in any way I can in the future.</p>
+            <footer>Xu, 2026</footer>
+          </article>
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>I am writing to express my sincere gratitude for the Certificate of Appreciation I received for participating in the Online Buddy volunteering scheme this year. It was truly an honor to contribute. I would also like to extend my heartfelt thanks to you for your guidance and support throughout the program for making the experience both rewarding and meaningful.</p>
+            <footer>Zhu, 2025</footer>
+          </article>
+          <article class="quote">
+            <span class="quote__mark" aria-hidden="true">&ldquo;</span>
+            <p>I would like to extend my deepest gratitude for the Online Buddy Appreciation Certificate I received. Your guidance has not only equipped me with essential skills but also inspired me deeply. I am truly grateful for the experience and look forward to applying what I have learned in my teaching career.</p>
+            <footer>Li, 2024</footer>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <h2 class="section-title">Interested in Learning More?</h2>
+        <p class="contact__lead">For further information about the HKU Online Learning Buddy Scheme, please contact:</p>
+        <article class="contact-card">
+          <div class="contact-card__photo">
+            <img src="images/team/louisa-yen.png" alt="Dr. Louisa Yen">
+          </div>
+          <div>
+            <h3>Dr. Louisa Yen</h3>
+            <p>IB Learning Community Coordinator</p>
+            <p>Faculty of Education</p>
+            <p>The University of Hong Kong</p>
+            <p class="contact-card__links">
+              <a href="mailto:lyen@hku.hk">lyen@hku.hk</a><br>
+              <a href="tel:+85239175430">(852) 3917 5430</a>
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span>The University of Hong Kong</span>
+      <p>&copy; <span id="year">2026</span> The University of Hong Kong. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
